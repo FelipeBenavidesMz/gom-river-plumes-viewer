@@ -1,5 +1,7 @@
 # gom-river-plumes-viewer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24664335.svg)](https://doi.org/10.5281/zenodo.24664335)
+
 Shiny application to explore **daily river plumes** in the Gulf of Maine,
 2002–2023, delineated from modelled surface salinity, together with river
 discharge, basin precipitation and three independent validation sections.
@@ -108,8 +110,19 @@ for publication. The full daily product is archived separately.
 
 ## Citation
 
-If you use this software, cite the archived version. See `CITATION.cff`, or the
-Zenodo DOI once the first release is archived.
+If you use this software, please cite the archived version:
+
+> Benavides-Martínez, I. F., Mills, K., & Portilla-Cabrera, C. V. (2026).
+> *GoM River Plumes Viewer: daily river plumes of the Gulf of Maine from
+> modelled salinity* [Computer software]. Zenodo.
+> https://doi.org/10.5281/zenodo.24664335
+
+The DOI above is the **concept DOI**: it always resolves to the latest version.
+To cite a specific release, use its own version DOI, listed on the Zenodo
+record. Version 1.0.1 is `10.5281/zenodo.24664336`.
+
+`CITATION.cff` carries the same information in machine-readable form; GitHub
+reads it for the *Cite this repository* button.
 
 ## License
 

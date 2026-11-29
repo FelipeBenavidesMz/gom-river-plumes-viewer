@@ -721,12 +721,18 @@ ui <- page_sidebar(
       "08_Validation_TSM/, which this section reads.")),
   # footer: institutional text centred, copyright below (the logos are at the top of the sidebar)
   tags$footer(class = "inst-foot",
-    div(class = "inst-row",
-      div(class = "inst-right",
-        tags$p(class = "inst-text", "Developed with the Gulf of Maine Research Institute (GMRI) and Northeastern University."),
-        tags$p(class = "inst-url", "gmri.org · northeastern.edu"))),
-    div(class = "inst-copy",
-      HTML(paste0("&copy; ", format(Sys.Date(), "%Y"), " GoM River Plumes Viewer &mdash; All rights reserved."))))
+              div(class = "inst-row",
+                  div(class = "inst-right",
+                      tags$p(class = "inst-text", "Developed with the Gulf of Maine Research Institute (GMRI) and Northeastern University."),
+                      tags$p(class = "inst-url", "gmri.org · northeastern.edu"))),
+              div(class = "inst-copy",
+                  HTML(paste0(
+                    "&copy; ", format(Sys.Date(), "%Y"),
+                    " GoM River Plumes Viewer &mdash; released under the MIT License<br>",
+                    "Cite as: Benavides-Mart&iacute;nez, Mills &amp; Portilla-Cabrera (2026). ",
+                    "<a href='https://doi.org/10.5281/zenodo.24664335' target='_blank' rel='noopener'>doi.org/10.5281/zenodo.24664335</a>",
+                    " &middot; ",
+                    "<a href='https://github.com/FelipeBenavidesMz/gom-river-plumes-viewer' target='_blank' rel='noopener'>source code</a>"))))
 )
 
 # ---- About (English, short) ------------------------------------------------------------------------------
