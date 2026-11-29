@@ -14,8 +14,8 @@ lobster settlement, https://doi.org/10.5281/zenodo.24661710
 ## What it does
 
 A plume is defined by the **salinity deficit** relative to the local marine
-background, not by turbidity. That separates river freshwater from coastal
-resuspension, which raises turbidity without lowering salinity.
+background. That separates river freshwater from coastal resuspension, which
+raises turbidity without lowering salinity.
 
 Daily surface salinity comes from the FVCOM hindcast of the Northeast Coastal
 Ocean Forecast System. Plumes are segmented with an adaptation of the PLUMES
@@ -70,8 +70,8 @@ there is nothing to configure. Launch it with `runApp()` or the RStudio
 |---|---|
 | `app.R` | UI and server. Control panel at the top for logo size, precipitation unit and path markers |
 | `data/plumes_light.nc` | Daily `plume_class` grid, 0.005°, 2002–2023 (−1 no data, 0 no plume, 1 distal, 2 proximal) |
-| `data/resumen_dominio_comun.csv` | Daily distal and proximal area over the common domain |
-| `data/caudal_dominio_diario.csv` | Daily river discharge index, USGS core gauges |
+| `data/common_domain_summary.csv` | Daily distal and proximal area over the common domain |
+| `data/domain_discharge_daily.csv` | Daily river discharge index, USGS core gauges |
 | `data/total_precipitation.csv` | Areal mean basin rainfall, GHCNd, fixed station network |
 | `data/shp/` | River mouths and river network |
 | `data/validation_buoys/` | Buoy validation tables |
