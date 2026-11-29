@@ -1,0 +1,22 @@
+# credentials: the deploy script carries the shinyapps token and secret
+deploy.R
+07_deploy_*.R
+.Renviron
+
+# belongs to the GHCNd precipitation work, not to this app
+ghcnd-inventory.txt
+salidas_evento/
+
+# rsconnect deployment record (account metadata; keep it on disk, do not delete)
+rsconnect/
+
+# R and RStudio
+.RData
+.Rhistory
+.Rapp.history
+.Rproj.user/
+
+# macOS and editors
+.DS_Store
+._*
+.vscode/

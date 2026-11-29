@@ -1,0 +1,53 @@
+{
+  "title": "GoM River Plumes Viewer: daily river plumes of the Gulf of Maine from modelled salinity",
+  "description": "<p>Shiny application to explore daily river plumes in the Gulf of Maine, 2002-2023, together with river discharge, basin precipitation and three independent validation sections.</p><p>A plume is defined by the salinity deficit relative to the local marine background rather than by turbidity, which separates river freshwater from coastal resuspension. Daily surface salinity comes from the FVCOM hindcast of the Northeast Coastal Ocean Forecast System. Plumes are segmented with an adaptation of the PLUMES algorithm (Tavora et al., 2023): the marine background and its noise are estimated per day and per zone from open water 5 to 20 km offshore, a seed is accepted at a river mouth when the deficit there clearly exceeds that noise, and the plume grows over connected nodes that are also clearly fresher. The proximal core is the fresher part of each plume and the distal extent is the whole plume. Results are delivered on a 0.005 degree grid restricted to the water area shared by both model meshes.</p><p>Study domain: longitude -71.5 to -66.5, latitude 41.3 to 45.2, that is the western and northern Gulf of Maine from Cape Cod to eastern Maine. The Bay of Fundy and the Nova Scotia shelf are outside it.</p><p>The application includes three validation sections: model salinity against six NERACOOS buoys, plume area against USGS river discharge and GHCNd basin precipitation, and model salinity against Sentinel-3 OLCI total suspended matter without thresholds, always comparing water at the same distance from the coast.</p><p>The plume series joins two model products, GOM3 coarse mesh up to 2016 and NECOFS fine mesh from 2017, whose absolute plume areas are not comparable.</p>",
+  "upload_type": "software",
+  "language": "eng",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Benavides-Martínez, Iván Felipe",
+      "orcid": "0000-0002-1139-3909",
+      "affiliation": "Universidad del Desarrollo, Santiago, Chile"
+    },
+    {
+      "name": "Mills, Kathy",
+      "orcid": "0000-0001-6078-7747",
+      "affiliation": "Gulf of Maine Research Institute, Portland, Maine, USA"
+    },
+    {
+      "name": "Portilla-Cabrera, Cristiam Victoriano",
+      "orcid": "0000-0003-4346-3972",
+      "affiliation": "Universidad Nacional de Colombia, Sede Medellín, Colombia"
+    }
+  ],
+  "keywords": [
+    "river plume",
+    "Gulf of Maine",
+    "sea surface salinity",
+    "FVCOM",
+    "NECOFS",
+    "PLUMES algorithm",
+    "plume segmentation",
+    "OLCI",
+    "total suspended matter",
+    "NERACOOS",
+    "Shiny",
+    "R"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ifbenavidesm.shinyapps.io/gom-plumes-viewer/",
+      "relation": "isIdenticalTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24661710",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "doi"
+    }
+  ]
+}
